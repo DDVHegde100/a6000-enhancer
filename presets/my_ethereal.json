@@ -1,0 +1,27 @@
+{
+  "name": "my_ethereal",
+  "description": "Custom ethereal glow — edit sliders and re-import.",
+  "base": {
+    "exposure_stops": 0.22,
+    "shadow_lift": 0.09,
+    "highlight_recovery": 0.24,
+    "contrast": 0.05,
+    "saturation": 0.07,
+    "clarity": 0.06,
+    "lens_vignette_correction": 0.19
+  },
+  "effects": {
+    "soft_haze": {"enabled": true, "lift": 0.04, "desaturate": 0.07, "warmth": 0.09},
+    "orton": {"enabled": true, "blur_sigma": 30.0, "opacity": 0.40, "blend_mode": "screen"},
+    "bloom": {"enabled": true, "threshold": 0.66, "blur_sigma": 20.0, "intensity": 0.28},
+    "split_tone": {
+      "enabled": true,
+      "shadow_rgb": [0.02, 0.05, 0.11],
+      "highlight_rgb": [1.0, 0.91, 0.74],
+      "balance": 0.04,
+      "strength": 0.26
+    },
+    "vignette": {"enabled": true, "strength": 0.12, "feather": 0.82}
+  },
+  "denoise": {"enabled": true, "auto": true}
+}
