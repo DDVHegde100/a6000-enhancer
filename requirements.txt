@@ -4,3 +4,4 @@ opencv-python-headless>=4.8.0
 Pillow>=10.0.0
 tifffile>=2024.2.12
 click>=8.1.0
+imageio>=2.33.0
