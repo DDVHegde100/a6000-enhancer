@@ -27,3 +27,5 @@ or cli:
 ```bash
 a6000-enhancer process ./photos -p ethereal_glow
 ```
+\n\n---\n\n**Author:** [Dhruv Hegde](https://github.com/DDVHegde100) · CS @ University of Michigan\n
+**License:** [MIT](LICENSE)
